@@ -1,2 +1,2 @@
 Welcome to the ESP_WeatherStation_PCB wiki!
-![](ESP_WeatherStation_PCB/ESP_WeatherStation.png)
+![](https://github.com/maxnil/ESP_WeatherStation_PCB/blob/master/ESP_WeatherStation.png)
